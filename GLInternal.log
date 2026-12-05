@@ -1,0 +1,190 @@
+[GLInternal] DllMain DLL_PROCESS_ATTACH
+[GLInternal] Pipe ready — \\.\pipe\GLInternalPipe
+[Scheduler] Hooked WaitingHybridScriptsJob slot 8 (job 0x000001AC212F2618). Its own next step will confirm which DataModel this is (see the 'Job 0x000001AC212F2618 confirmed...' line right after).
+[GLInternal] StepHook installed.
+[GLInternal] StepHook retry timer started (500 ms interval).
+[Pipe] Pending ConnectNamedPipe failed: 995 — re-listening.
+[Scheduler] HookedStep entered!
+[Scheduler] Job 0x000001AC212F2618: engine Name check failed (exception 0xC0000005).
+[D3DHook] Present + ResizeBuffers hooked. Waiting for first frame...
+[Environment] Hooked DataModel __namecall & __index for HttpGet support.
+[Environment] Native C++ UNC initialized (77 executor closures).
+[GLInternal] lua_State ready — environment (re)initialized for global_State 0x000001B700000090.
+[D3DHook] ImGui initialized. Toggle menu: Right Shift.
+[Pipe] Client connected — reading...
+[Pipe] Received 22 bytes — queuing script.
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001C8360 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 38 bytes — queuing script.
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000608B0 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 466 bytes — queuing script.
+[Execution] Script split into 9 chunks (bytecode size limit workaround).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063BE0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000629E0 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000625F0 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700062560 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700062440 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000620E0 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700061D80 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700061900 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700060D30 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 20 bytes — queuing script.
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063370 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 284 bytes — queuing script.
+[Execution] Script split into 5 chunks (bytecode size limit workaround).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000620E0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700061D80 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700061900 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700060D30 after TaskSpawn: ERRORED (check F9 console) (status=2).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001CA7F0 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 1128 bytes — queuing script.
+[Execution] Script split into 8 chunks (bytecode size limit workaround).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000639A0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700062440 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001C74C0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001C7430 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) failed (code 1): GLInternal: bytecode corrupted
+[Execution] Luau_Load fallback failed (code 1): GLInternal: bytecode corrupted
+[Execution] All load methods failed.
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001C79D0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) failed (code 1): GLInternal: bytecode corrupted
+[Execution] Luau_Load fallback failed (code 1): GLInternal: bytecode corrupted
+[Execution] All load methods failed.
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7001C7790 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 350 bytes — queuing script.
+[Execution] Script split into 5 chunks (bytecode size limit workaround).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063BE0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000637F0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063760 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000636D0 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B7000635B0 after TaskSpawn: finished (status=0).
+[Pipe] Client connected — reading...
+[Pipe] Received 143 bytes — queuing script.
+[Execution] Script split into 2 chunks (bytecode size limit workaround).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063A30 after TaskSpawn: finished (status=0).
+[Execution] LuaVM_Load (RSB1) succeeded!
+[Execution] Scheduling closure via TaskSpawn (preferred) / TaskDefer (fallback)...
+[Execution] TaskSpawn call returned 1.
+[Execution] TaskSpawn/TaskDefer returned successfully.
+[Execution] Thread 0x000001B700063490 after TaskSpawn: finished (status=0).

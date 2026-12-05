@@ -1,0 +1,92 @@
+[23:34:07] [DEBUG]: Driver service 'PhantomKiller' active.
+[23:34:07] [DEBUG]: Roblox PID: 2360
+[23:34:07] [DEBUG]: Hyperion base: 0x7ff7199d0000
+[23:34:07] [DEBUG]: Waiting for DataModel (join a game)...
+[23:34:10] [DEBUG]: DataModel: 0x23897c3cec0
+[23:34:10] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=2433
+[23:34:10] [DEBUG]: SetBytecode OK (in-place): ptr=2442068183296 sz=2433
+[23:34:10] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[23:34:11] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[23:34:11] [DEBUG]: SetBytecode OK (in-place): ptr=2442267836640 sz=2433
+[23:34:11] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[23:34:11] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[23:34:11] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[23:34:11] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
+[13:57:03] [DEBUG]: LoadKernelDriver: using driver file C:\Users\dasil\Downloads\GLExternal-main\GLExternal-main\Build\PhantomKiller.sys
+[13:57:03] [DEBUG]: Driver service 'PhantomKiller' active.
+[13:57:03] [DEBUG]: Roblox PID: 9008
+[13:57:03] [DEBUG]: Hyperion base: 0x7ff7005c0000
+[13:57:03] [DEBUG]: Waiting for DataModel (join a game)...
+[13:57:07] [DEBUG]: DataModel: 0x2522f5dcec0
+[13:57:09] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=14087
+[13:57:09] [DEBUG]: SetBytecode OK (in-place): ptr=2552066230528 sz=2433
+[13:57:09] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[13:57:09] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[13:57:09] [DEBUG]: SetBytecode OK (in-place): ptr=2551698395360 sz=2433
+[13:57:09] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[13:57:09] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[13:57:09] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[13:57:09] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
+[13:57:44] [ERROR]: Error getting ScriptsHolder on execution!
+[13:59:40] [ERROR]: Error getting ScriptsHolder on execution!
+[18:05:21] [DEBUG]: LoadKernelDriver: using driver file C:\Users\dasil\Downloads\GLExternal-main\GLExternal-main\Build\PhantomKiller.sys
+[18:05:21] [DEBUG]: Driver service 'PhantomKiller' active.
+[18:05:21] [DEBUG]: Roblox PID: 1664
+[18:05:21] [DEBUG]: Hyperion base: 0x7ff7092d0000
+[18:05:21] [DEBUG]: Waiting for DataModel (join a game)...
+[18:05:24] [DEBUG]: DataModel: 0x29e16b2cec0
+[18:05:25] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=14087
+[18:05:25] [DEBUG]: SetBytecode OK (in-place): ptr=2877892055296 sz=2441
+[18:05:25] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[18:05:25] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[18:05:25] [DEBUG]: SetBytecode OK (in-place): ptr=2877886116064 sz=2441
+[18:05:25] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[18:05:25] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[18:05:25] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[18:05:25] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
+[10:47:32] [DEBUG]: LoadKernelDriver: using driver file C:\Users\dasil\Downloads\GLExternal-main\GLExternal-main\Build\PhantomKiller.sys
+[10:47:32] [DEBUG]: Driver service 'PhantomKiller' active.
+[10:47:32] [DEBUG]: Roblox PID: 20776
+[10:47:32] [DEBUG]: Hyperion base: 0x7ff61e930000
+[10:47:32] [DEBUG]: Waiting for DataModel (join a game)...
+[10:47:37] [DEBUG]: DataModel: 0x1c3b9080ec0
+[10:47:37] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=14087
+[10:47:37] [DEBUG]: SetBytecode OK (in-place): ptr=1941230168320 sz=2441
+[10:47:37] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[10:47:37] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[10:47:37] [DEBUG]: SetBytecode OK (in-place): ptr=1940887597280 sz=2441
+[10:47:37] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[10:47:37] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[10:47:37] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[10:47:37] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
+[10:49:44] [DEBUG]: Closing in 10 seconds...
+[14:47:40] [DEBUG]: LoadKernelDriver: using driver file C:\Users\dasil\Downloads\GLExternal-main\GLExternal-main\Build\PhantomKiller.sys
+[14:47:40] [DEBUG]: Driver service 'PhantomKiller' active.
+[14:47:40] [DEBUG]: Roblox PID: 1304
+[14:47:40] [DEBUG]: Hyperion base: 0x7ff61e930000
+[14:47:40] [DEBUG]: Waiting for DataModel (join a game)...
+[14:47:43] [DEBUG]: DataModel: 0x2a659e00ec0
+[14:47:43] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=14087
+[14:47:43] [DEBUG]: SetBytecode OK (in-place): ptr=2913532709120 sz=2441
+[14:47:43] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[14:47:43] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[14:47:43] [DEBUG]: SetBytecode OK (in-place): ptr=2913509998816 sz=2441
+[14:47:43] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[14:47:43] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[14:47:43] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[14:47:43] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
+[17:15:17] [DEBUG]: LoadKernelDriver: using driver file C:\Users\dasil\Downloads\GLExternal-main\GLExternal-main\Build\PhantomKiller.sys
+[17:15:17] [DEBUG]: Driver service 'PhantomKiller' active.
+[17:15:17] [DEBUG]: Roblox PID: 25464
+[17:15:17] [DEBUG]: Hyperion base: 0x7ff61e930000
+[17:15:17] [DEBUG]: Waiting for DataModel (join a game)...
+[17:15:19] [DEBUG]: DataModel: 0x1dd9e56cec0
+[17:15:19] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=14087
+[17:15:19] [DEBUG]: SetBytecode OK (in-place): ptr=2052142149888 sz=2441
+[17:15:19] [DEBUG]: Bootstrapped Environment.lua into ModuleScript: InspectAndBuy
+[17:15:19] [DEBUG]: SetBytecode layout: ptrOff=0x18 oldSz=28384
+[17:15:19] [DEBUG]: SetBytecode OK (in-place): ptr=2052144799968 sz=2441
+[17:15:19] [DEBUG]: Also bootstrapped Environment.lua into ModuleScript: Help
+[17:15:19] [DEBUG]: Open ESC -> Help (or People -> Inspect) in Roblox to activate!
+[17:15:19] [DEBUG]: HTTP Bridge listening on http://127.0.0.1:7646/GLExecutor_ExecuteRequest
+[17:15:19] [DEBUG]: Open GLInterface.exe to send and execute Luau scripts.
